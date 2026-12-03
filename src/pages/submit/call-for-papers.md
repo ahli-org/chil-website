@@ -81,6 +81,7 @@ Submissions to preprint servers (such as ArXiv or MedRxiv) are allowed while the
 
 To promote community interaction, **at least one author of each accepted paper is required to register for, attend, and present the work at the conference** in order for the paper to appear in the conference proceedings. This policy is subject to change. Registration details are forthcoming.
 
+<a id="reciprocal-review"></a>
 ## Reciprocal Reviewing Requirement
 
 To support a high-quality and equitable review process amidst increasing submission volumes, AHLI has a reciprocal review policy.
