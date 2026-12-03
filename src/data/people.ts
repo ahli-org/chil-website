@@ -381,7 +381,7 @@ export const ORGANIZERS: Person[] = [
   {
     "name": "Sarah Jabbour",
     "affil": "University of Chicago",
-    "role": "Local Chair (Support)",
+    "role": "Local Chair",
     "url": "https://sjabbour.github.io/",
     "photo": "people/d82e8cce70.png"
   },
