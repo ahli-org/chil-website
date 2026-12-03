@@ -291,7 +291,7 @@ export const ORGANIZERS: Person[] = [
     "name": "Michael Oberst",
     "affil": "Johns Hopkins University",
     "role": "Program Chair",
-    "url": "https://www.michaeloberst.com/",
+    "url": "https://www.michaelkoberst.com",
     "photo": "people/df09db52cd.png"
   },
   {
