@@ -149,7 +149,7 @@ Submissions that are not desk rejected will be reviewed by at least 3 reviewers.
 
 **Ethical Data Handling:** For data involving human subjects, does the submission describe data acquisition and report ethics oversight (e.g., IRB approval or exemption, informed consent or a waiver, data use agreements)?
 
-Final decisions will be made by the CHIL Organizing Committee, taking into account reviewer comments, ratings of confidence and expertise, and our own editorial judgment. Reviewers will be able to flag submissions for ethical issues, relevance, and suitability concerns.
+Final decisions will be made by the CHIL Organizing Committee, taking into account reviewer comments, ratings of confidence and expertise, and our own editorial judgment. Reviewers will be able to flag submissions for ethical issues, relevance, and suitability concerns. Interested in reviewing? Fill out this [form]([https://example.com](https://docs.google.com/forms/d/e/1FAIpQLScsI6iNfmSEOLFxl3hS7v2-gsHaKTrKt8vgEYp5SDl_xl-Vng/viewform)).
 
 ## Open Access
 
