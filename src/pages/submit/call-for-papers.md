@@ -34,7 +34,7 @@ CHIL invites submissions on a broad range of topics at the intersection of machi
 
 ### Submission Site
 
-Submissions should be made via OpenReview (conference submission link to follow). All authors must have an [OpenReview](https://openreview.net/) account with a complete profile to support conflict-of-interest checks.
+Submissions should be made via [OpenReview Conference Submission Link](https://openreview.net/group?id=chilconference.org/CHIL/2027). All authors must have an [OpenReview](https://openreview.net/) account with a complete profile to support conflict-of-interest checks.
 
 Account approval can take up to two weeks, so please register by January 15 to ensure you can submit by the February 3 deadline.
 
